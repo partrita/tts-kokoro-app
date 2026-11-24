@@ -3,7 +3,7 @@ name = "tts-kokoro-app"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 dependencies = [
     "accelerate>=1.15.0",
     "docling>=2.20.0",
