@@ -1,5 +1,8 @@
 # tts-kokoro-app
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/tts-kokoro-app.svg)](https://github.com/partrita/tts-kokoro-app/blob/main/LICENSE)
+
 Kokoro TTS 및 VoxCPM을 위한 로컬 애플리케이션입니다.
 
 ## 지원 모델
